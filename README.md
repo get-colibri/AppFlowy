@@ -1,116 +1,273 @@
-<h1 align="center" style="border-bottom: none">
-    <b>
-        <a href="https://www.appflowy.io">AppFlowy.IO</a><br>
-    </b>
-    ⭐️  The Open Source Alternative To Notion  ⭐️ <br>
-</h1>
+---
+title: Learning Markdown
+tags: [onboarding]
 
-<p align="center">
-You are in charge of your data and customizations.
-</p>
+---
 
-<p align="center">
-<a href="https://discord.gg/9Q2xaN37tV"><img src="https://img.shields.io/badge/AppFlowy.IO-discord-orange"></a>
-<a href="https://github.com/AppFlowy-IO/appflowy"><img src="https://img.shields.io/github/stars/AppFlowy-IO/appflowy.svg?style=flat&logo=github&colorB=deeppink&label=stars"></a>
-<a href="https://github.com/AppFlowy-IO/appflowy"><img src="https://img.shields.io/github/forks/AppFlowy-IO/appflowy.svg"></a>
-<a href="https://opensource.org/licenses/AGPL-3.0"><img src="https://img.shields.io/badge/license-AGPL-purple.svg" alt="License: AGPL"></a>
+# Learning Markdown
+If you're new to Markdown and just starting to explore its capabilities, this guide is for you. Here you'll learn the basics, from simple text formatting to creating lists and more. By the end, you'll have the skills you need to write clean and structured documents with ease. 
 
-</p>
+The Markdown syntax will be written in the `code blocks` and an example of how it will appear is shown underneath.
 
-<p align="center">
-    <a href="http://www.appflowy.io"><b>Website</b></a> •
-    <a href="https://discord.gg/9Q2xaN37tV"><b>Discord</b></a> •
-    <a href="https://twitter.com/appflowy"><b>Twitter</b></a>
-</p>
+With that, let's get started!
 
-<p align="center"><img src="https://user-images.githubusercontent.com/12026239/236664610-fc209a97-815e-4716-af07-d94a859d1907.png" alt="AppFlowy Docs & Notes & Wikis" width="1000px" /></p>
-<p align="center"><img src="https://user-images.githubusercontent.com/12026239/236664628-5def2450-914a-4b2d-b907-92b7476b9863.png" alt="AppFlowy Databases for Tasks and Projects" width="1000px" /></p>
-<p align="center"><img src="https://user-images.githubusercontent.com/12026239/236664642-22e26c1b-5eae-4635-9aa6-b12ecf1c3c46.png" alt="AppFlowy Kanban Board for To-Dos" width="1000px" /></p>
-<p align="center"><img src="https://github.com/AppFlowy-IO/AppFlowy/assets/12026239/6be93d2b-a5c5-48a9-b7cf-c599d5f5140c" alt="AppFlowy Calendars for Plan and Manage Content" width="1000px" /></p>
-<p align="center"><img src="https://user-images.githubusercontent.com/12026239/236664657-dc5291f3-67b0-4a43-a818-640e92735deb.png" alt="AppFlowy OpenAI GPT Writers" width="1000px" /></p>
+## What we'll cover
+- [Markdown syntax](#Markdown-syntax)
+- [Text style](#Text-style)
+- [Tables](#Tables)
+- [Table of contents](#Table-of-contents)
+- [Edit vs View pages](#Edit-vs-View-pages)
+- [Further learning](#Further-learning)
 
-## User Installation
+## Markdown syntax
+### Unordered list
+Syntax: `- unordered list`
+- unordered list
+### Ordered list
+Syntax: `1. ordered list`
+1. ordered list
+### Task
+Syntax: `- [ ] task`
+- [ ] task
 
-* [Windows/Mac/Linux](https://appflowy.gitbook.io/docs/essential-documentation/install-appflowy/installation-methods/mac-windows-linux-packages)
-* [Docker](https://appflowy.gitbook.io/docs/essential-documentation/install-appflowy/installation-methods/installing-with-docker)
-* [Source](https://appflowy.gitbook.io/docs/essential-documentation/install-appflowy/installation-methods/from-source)
+:::success
+>[!Tip] Pressing  <kbd>Tab</kbd>  within a line will achieve the effect of a sublist.
+>Edit according to your needs.
 
-## Built With
+1. order list
+    - unorder list
+2. order list
+    - [ ] task
+:::
 
-* [Flutter](https://flutter.dev/)
+### Quote
+Syntax: `> quote`
+> quote
+### Add editing time
+Syntax: Enter `>[]` , move your mouse to the right and a menu (second option) will appear allowing you to insert the current time in the document.
 
-* [Rust](https://www.rust-lang.org/)
+Just like this :point_down:
+>[time=Wed, Oct 30, 2024 8:23 PM]
 
-## Stay Up-to-Date
+### Quote alert
+Syntax: Type `>[!]` and move your cursor after the`!` (if it's not already. From there, type or select either `Note`, `Tip`, `Important`, `Warning`, or `Caution`.
 
-<p align="center"><img src="https://github.com/AppFlowy-IO/appflowy/blob/main/doc/imgs/howtostar.gif" alt="AppFlowy Github - how to star the repo" width="100%" /></p>
+>[!Note]
 
-## Getting Started with development
+>[!Tip]
 
-Please view the [documentation](https://appflowy.gitbook.io/docs/essential-documentation/contribute-to-appflowy) for OS specific development instructions
+>[!Important]
 
-## Roadmap
+>[!Warning]
 
-* [AppFlowy Roadmap ReadMe](https://appflowy.gitbook.io/docs/essential-documentation/roadmap)
-* [AppFlowy Public Roadmap](https://github.com/orgs/AppFlowy-IO/projects/5/views/12)
+>[!Caution]
 
-If you'd like to propose a feature, submit a feature request [here](https://github.com/AppFlowy-IO/AppFlowy/issues/new?assignees=&labels=&template=feature_request.yaml&title=%5BFR%5D+) <br/>
-If you'd like to report a bug, submit a bug report [here](https://github.com/AppFlowy-IO/AppFlowy/issues/new?assignees=&labels=&template=bug_report.yaml&title=%5BBug%5D+)
+### Color blocks
+Use these color blocks to emphasize important information. Simply replace the text after ``:::`` with ``info/success/warning/danger``, and the text editor will do the rest.
 
-## **Releases**
+Syntax:
+```
+:::warning
+text
+:::
+```
 
-Please see the [changelog](https://www.appflowy.io/whatsnew) for more details about a given release.
+Color blocks will look like these :point_down: 
+:::warning
+:warning: Warnings
+:::
 
-## Contributing
+:::danger
+:radioactive_sign: Danger
+:::
 
-Contributions make the open-source community a fantastic place to learn, inspire, and create. Any contributions you make are **greatly appreciated**. Please look at [Contributing to AppFlowy](https://appflowy.gitbook.io/docs/essential-documentation/contribute-to-appflowy/contributing-to-appflowy) for details.
+:::info
+:information_source: Info
+:::
 
-If your Pull Request is accepted as it fixes a bug, adds functionality, or makes AppFlowy's codebase significantly easier to use or understand, **Congratulations!** If your administrative and managerial work behind the scenes sustains the community, **Congratulations!** You are now an official contributor to AppFlowy. Get in touch with us ([link](https://tally.so/r/mKP5z3)) to receive the very special Contributor T-shirt!
-Proudly wear your T-shirt and show it to us by tagging [@appflowy](https://twitter.com/appflowy) on Twitter.
-
-
-## Translations 🌎🗺
-
-[![translation badge](https://inlang.com/badge?url=github.com/AppFlowy-IO/AppFlowy)](https://inlang.com/editor/github.com/AppFlowy-IO/AppFlowy?ref=badge)
-
-To add translations, you can manually edit the JSON translation files in `/frontend/appflowy_flutter/assets/translations`, use the [inlang online editor](https://inlang.com/editor/github.com/AppFlowy-IO/AppFlowy), or run `npx inlang machine translate` to add missing translations.
+:::success
+ :100: Success
+:::
 
 
-## Join the community to build AppFlowy together
+### Hyperlink
+Syntax: `[Display name](URL)`
+[Display name](URL)
 
-<a href="https://github.com/AppFlowy-IO/AppFlowy/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=AppFlowy-IO/AppFlowy" />
-</a>
 
-## Why Are We Building This?
+## Text style
+### Headers
 
-Notion has been our favourite project and knowledge management tool in recent years because of its aesthetic appeal and functionality. Our team uses it daily, and we are on its paid plan. However, as we all know, Notion has its limitations. These include weak data security and poor compatibility with mobile devices. Likewise, alternative collaborative workplace management tools also have their constraints.
+Put `#` at the beginning of a line and it becomes a header. Two `#`s create a level 2 header, and so on.
 
-The limitations we encountered using these tools and our past work experience with collaborative productivity tools have led to our firm belief that there is a glass ceiling on what's possible for these tools in the future. This emanates from the fact that these tools will probably struggle to scale horizontally at some point and be forced to prioritize a proportion of customers whose needs differ from the rest. While decision-makers want a workplace OS, it is impossible to come up with a one-size fits all solution in such a fragmented market.
+```
+# text
 
-When a customer's evolving core needs are not satisfied, they either switch to another or build one from the ground up, in-house. Consequently, they either go under another ceiling or buy an expensive ticket to learn a hard lesson. This is a requirement for many resources and expertise, building a reliable and easy-to-use collaborative tool, not to mention the speed and native experience. The same may apply to individual users as well.
+## text
 
-All these restrictions necessitate our mission - to make it possible for anyone to create apps that suit their needs well.
+### text
 
-* To individuals, we would like to offer Notion's functionality, data security, and cross-platform native experience.
-* To enterprises and hackers, AppFlowy is dedicated to offering building blocks and collaboration infra services to enable you to make apps on your own. Moreover, you have 100% control of your data. You can design and modify AppFlowy your way, with a single codebase written in Flutter and Rust supporting multiple platforms armed with long-term maintainability.
+#### text
 
-We decided to achieve this mission by upholding the three most fundamental values:
+##### text
 
-* Data privacy first
-* Reliable native experience
-* Community-driven extensibility
+###### text
+```
 
-We do not claim to outperform Notion in terms of functionality and design, at least for now. Besides, our priority doesn't lie in more functionality at the moment. Instead, we would like to cultivate a community to democratize the knowledge and wheels of making complex workplace management tools while enabling people and businesses to create beautiful things on their own by equipping them with a versatile toolbox of building blocks.
+### Bold
+Syntax: `**bold**`
+**bold**
 
-## License
+### Italic
+Syntax: `_italics_`
+_italics_
 
-Distributed under the AGPLv3 License. See [`LICENSE.md`](https://github.com/AppFlowy-IO/AppFlowy/blob/main/LICENSE) for more information.
+### Literals
+Syntax: Wrap the text with \` \` before and after.
+`  Literal example  `
+### Strikethrough
+Syntax: `~~strikethrough~~`
+~~strikethrough~~
 
-## Acknowledgements
+### Highlight
+Syntax: `==highlight==`
+==highlight==
 
-Special thanks to these amazing projects which help power AppFlowy.IO:
+### Superscripts
+Syntax: `21^th^ Century`
+21^th^ Century
 
-* [flutter-quill](https://github.com/singerdmx/flutter-quill)
-* [cargo-make](https://github.com/sagiegurari/cargo-make)
-* [contrib.rocks](https://contrib.rocks)
+### Subscripts
+Syntax: `H~2~O`
+H~2~O
+
+### Code block (HTML, Python, Markdown, CSS, etc.)
+
+1. Use ` ``` `  to wrap the syntax on the first and last lines.
+2. You can specify the type of language in the code block, e.g. html, javascript, python, markdown.
+3. Just like this :point_down: 
+    ```
+    ```python
+      print('Hello, world!')
+      # See if you can set arbitrary line number or 
+      # change syntax highlighting for different language
+      # in this code block.    
+    ```
+4. Then you can move the mouse to the right of the language name, and use the menu to select adding line number, auto-wrap[^auto-wrap], or no effect at all.
+
+This is what it looks like after rendering :point_down: 
+
+```python=6
+  print('Hello, world!')
+  # See if you can set arbitrary line number or 
+  # change syntax highlighting for different language
+  # in this code block.
+```
+
+## We value your feedback!
+Did you find this guide helpful? Answer one question in [this survey](https://tally.so/r/mV16qN) and let us know.
+
+## Tables
+Creating tables with Markdown can be messy, so we created a tool to make it easier. Simply click the Table icon in the toolbar at the top of the text editor.
+
+![image](https://hackmd.io/_uploads/SJss0x73R.png)
+
+| Column 1 | Column 2 | Column 3 |
+|:-------- |:--------:| --------:|
+| Some     |  thing   |     nice |
+| Text     |   Text   |     Text |
+
+Then, if you click on any cell within the table, the Table Editing Mode appears within the toolbar at the top of the page. 
+
+[ → Learn more about creating a table here](https://hackmd.io/c/tutorials/%2Fs%2Fhow-to-create-table?utm_source=prepopulatednote&utm_medium=editor&utm_campaign=markdownsyntaxtutorial&utm_content=tutorial)
+
+### Paste a table from Excel
+You can also paste a table directly from Excel.
+
+Simply select "Enable smart paste" in the text editor settings and you're set.
+
+![PasteTable_HackMD](https://hackmd.io/_uploads/r16n7CLg1g.png)
+
+## Table of contents
+
+You can type `[toc]` to add a table of contents of your note as below:
+
+[toc]
+
+:::info
+:bulb: **Navigating Menu**
+
+If it's not already shown, you can bring up the table of contents by clicking the `☰` icon at the bottom-left of the View pane:
+
+<img style="display:block;margin:20px auto;padding:1px;border:1px #eee;width:90%;" src="https://hackmd.io/_uploads/Bk3WLW4D0.gif" />
+:::
+
+## We value your feedback!
+Did you find this guide helpful? Answer one question in [this survey](https://tally.so/r/mV16qN) and let us know.
+
+## Edit vs View pages
+#### Edit page
+The Edit page of the HackMD editor is where all the magic happens -- it's your place for writing and formatting content with Markdown. 
+![image](https://hackmd.io/_uploads/SyYgxv011x.png)
+
+#### View page
+The View page of the HackMD editor displays how your note will be rendered; a display of the formatted text, including headings, links, and images. It's a great way to ensure your content appears exactly as you intend before sharing or publishing.
+
+You can jump back into editing at any time by clicking the `🖌️ Edit` button at the top right-hand corner of the page.
+
+![image](https://hackmd.io/_uploads/BJTRkwCyJe.png)
+
+:::success
+:bulb: **Three modes in your editor**
+
+Please locate these three icons at the top of HackMD. Here you can toggle between Edit/Both/View mode (from left to right).
+
+![image](https://hackmd.io/_uploads/SylF_e4vR.png =150x)
+
+We like to set it to Both mode so that you can take notes in Markdown in the left pane and see how it renders in the right pane.
+:::
+
+## Further learning
+Want to learn more ways you can use HackMD? Check out the Beginner and Expert Guides in your workspace. 
+
+The Beginner Guide covers:
+- Workspace & sidebar
+- Personal workspace
+- Create a note
+- Start with a template
+- Insert images & gifs
+- Comments
+- Suggest edit
+- Share & set permissions
+- Publishing
+
+The Expert Guide covers:
+- Team workspace
+- Sync with GitHub
+- API calls
+- Book mode
+- Custom templates
+- Embed notes
+- LaTeX & MathJax
+- UML diagrams
+
+Before you go, HackMD has an official user manual with instructions for all its features!
+
+In our tutorial book, you'll find detailed guides to all the main features of HackMD that boost your productivity.
+
+### :point_right: [HackMD Tutorial Book](https://hackmd.io/c/tutorials/%2Fs%2Ftutorials?utm_source=prepopulatednote&utm_medium=editor&utm_campaign=markdownsyntaxtutorial&utm_content=tutorial) :point_left:
+
+Don't want to miss the latest news and feature updates from HackMD? Be sure to follow our social channels or join us on Discord.
+
+- :mailbox: support@hackmd.io
+- <i class="fa fa-file-text"></i> [X (Twitter)](https://x.com/hackmdio)
+- <i class="fa fa-file-text"></i> [Facebook](https://www.facebook.com/hackmdio)
+- <i class="fa fa-file-text"></i> [LinkedIn](https://www.linkedin.com/company/hackmd)
+- <i class="fa fa-file-text"></i> [Discord](https://discord.gg/rAkfPd5Z)
+
+
+## We value your feedback!
+Did you find this guide helpful? Answer one question in [this survey](https://tally.so/r/mV16qN) and let us know.
+
+
+[^auto-wrap]:The system will automatically line-break 'Code block text that exceeds the width of the document' so that the content of the code block can be displayed in its entirety without the need to roll the scroll wheel to view it.
